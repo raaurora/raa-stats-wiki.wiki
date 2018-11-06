@@ -1,6 +1,6 @@
 # Welcome to the raa-stats-wiki wiki!
 
-![](raa-stats-wiki/assets/images/STATS_logo_color.svg )
+![](raa-stats-wiki/assets/images/STATS_logo_color.svg)
 
 
 TOC
