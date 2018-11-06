@@ -1,4 +1,7 @@
-Welcome to the raa-stats-wiki wiki!
+# Welcome to the raa-stats-wiki wiki!
+
+
+![STATS Wiki](/assets/images/STATS_logo_color.svg)
 
 TOC
 
