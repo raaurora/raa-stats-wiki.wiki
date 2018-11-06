@@ -1,6 +1,6 @@
 # Welcome to the raa-stats-wiki wiki!
 
-![stats](https://github.com/raaurora/raa-stats-wiki/assets/images/STATS_logo_color.svg)
+![stats](https://github.com/raaurora/raa-stats-wiki/blob/master/assets/images/STATS_logo_color.svg)
 
 
 ## TOC
