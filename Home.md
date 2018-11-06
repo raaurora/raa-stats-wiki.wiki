@@ -1,7 +1,7 @@
 # Welcome to the raa-stats-wiki wiki!
 
+![](raa-stats-wiki/assets/images/STATS_logo_color.svg )
 
-![STATS Wiki](raa-stats-wiki/assets/images/STATS_logo_color.svg)
 
 TOC
 
